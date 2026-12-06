@@ -1,0 +1,44 @@
+Package: tm.tgr
+Title: 'teal' Modules for Volumetric Tumor Growth Rate
+Version: 0.0.0.9000
+Authors@R: person(
+    "Yaoguang", "Ma",
+    email = "ygma0929@gmail.com",
+    role = c("aut", "cre")
+  )
+Description: Provides open-source 'teal' modules for interactive volumetric
+    tumor trajectory review ('tm_g_tgr()', built on 'plotly::plot_ly()') and
+    arm-level tumor growth rate (TGR) summary tables ('tm_t_tgr()', built on
+    'rtables'), along with reusable non-Shiny builders for glioma and similar
+    solid-tumor studies. Subject-level TGR is estimated by ordinary least
+    squares on log-transformed tumor volume over time and summarized across
+    treatment arms with t confidence intervals.
+License: MIT + file LICENSE
+URL: https://github.com/ygma-bitc/tm.tgr
+BugReports: https://github.com/ygma-bitc/tm.tgr/issues
+Depends:
+    R (>= 4.1)
+Imports:
+    checkmate (>= 2.1.0),
+    ggplot2 (>= 3.4.0),
+    plotly (>= 4.10.0),
+    rtables (>= 0.6.0),
+    shiny (>= 1.8.0),
+    shinyvalidate (>= 0.1.0),
+    stats,
+    teal (>= 1.2.0),
+    teal.picks (>= 0.3.0),
+    teal.widgets (>= 0.4.0),
+    utils
+Suggests:
+    knitr,
+    pkgload,
+    rmarkdown,
+    teal.data (>= 0.5.0),
+    testthat (>= 3.2.0),
+    withr
+Config/testthat/edition: 3
+Encoding: UTF-8
+Language: en-US
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 8.0.0
