@@ -110,6 +110,29 @@ shiny::runApp(app)
 
 You can also launch the bundled synthetic example app via `shiny::runApp(system.file("examples", "app.R", package = "tm.tgr"))` or `shiny::runApp("app.R")` from the repository root.
 
+## References
+
+### Clinical endpoint motivation (TGR)
+
+- Mellinghoff IK, van den Bent MJ, Blumenthal DT, et al. Vorasidenib in IDH1- or IDH2-Mutant Low-Grade Glioma (INDIGO). *N Engl J Med.* 2023;389(7):589–601. doi:10.1056/NEJMoa2304194 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/37272516/), [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11445763/)).
+- Cloughesy TF, van den Bent MJ, Touat M, et al. Vorasidenib in IDH1-mutant or IDH2-mutant low-grade glioma (INDIGO): secondary and exploratory endpoints from a randomised, double-blind, placebo-controlled, phase 3 trial. *Lancet Oncol.* 2025;26(12):1665–1675. doi:10.1016/S1470-2045(25)00472-3 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/41175888/)).
+- Wen PY, Mellinghoff IK, van den Bent MJ, et al. LTBK-06. Impact of vorasidenib treatment on mutant IDH1 or IDH2 diffuse glioma tumor growth rate: results from the randomized, double-blind, phase 3 INDIGO study. *Neuro-Oncology.* 2023;25(Suppl 5):v310–v311. doi:10.1093/neuonc/noad179.1202 ([PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10656880/)).
+- ClinicalTrials.gov. Study of Vorasidenib (AG-881) in Participants With Residual or Recurrent Grade 2 Glioma With an IDH1 or IDH2 Mutation (INDIGO). Identifier: [NCT04164901](https://clinicaltrials.gov/study/NCT04164901).
+
+### Volumetric growth kinetics and statistical methodology
+
+- Ferté C, Fernandez M, Hollebecque A, et al. Tumor growth rate is an early indicator of antitumor drug activity in phase I clinical trials. *Clin Cancer Res.* 2014;20(1):246–252. doi:10.1158/1078-0432.CCR-13-2098 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/24240109/)).
+- Huang RY, Young RJ, Ellingson BM, et al. Volumetric analysis of IDH-mutant lower-grade glioma: a natural history study of tumor growth rates before and after treatment. *Neuro-Oncology.* 2020;22(12):1822–1830. doi:10.1093/neuonc/noaa105 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/32328652/), [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7746936/)).
+- Ellingson BM, Kim GHJ, Brown M, et al. Volumetric measurements are preferred in the evaluation of mutant IDH inhibition in non-enhancing diffuse gliomas: evidence from a phase I trial of ivosidenib. *Neuro-Oncology.* 2022;24(5):770–778. doi:10.1093/neuonc/noab256 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/34739556/)).
+- Pallud J, Blonski M, Mandonnet E, et al. Velocity of tumor spontaneous expansion predicts long-term outcomes for diffuse low-grade gliomas. *Neuro-Oncology.* 2013;15(5):595–606. doi:10.1093/neuonc/nos331 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/23393207/)).
+- Laird NM, Ware JH. Random-effects models for longitudinal data. *Biometrics.* 1982;38(4):963–974. doi:10.2307/2529876. (Background for longitudinal linear mixed-effects modeling; deferred as a future extension point in `tm.tgr`.)
+
+### Data standards and software ecosystem
+
+- CDISC. [Analysis Data Model (ADaM)](https://www.cdisc.org/standards/foundational/adam) (`ADSL` and `ADTR` conventions; `tm.tgr` maps datasets by role).
+- [Pharmaverse](https://pharmaverse.org): `teal`, `teal.picks`, `teal.widgets`, and `rtables`.
+- Sievert C. *Interactive Web-Based Data Visualization with R, plotly, and shiny.* Boca Raton, FL: Chapman and Hall/CRC; 2020 (`plotly`).
+
 ## License
 
 MIT — see [LICENSE](LICENSE) and [LICENSE.md](LICENSE.md).

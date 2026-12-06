@@ -1,4 +1,4 @@
-# tm.tgr 0.0.0.9000
+# tm.tgr 0.1.0
 
 * Initial v1 development scaffold for `tm.tgr`.
 * Added role-based data standardization (`standardize_adsl()`, `standardize_adtr()`) and preparation (`prep_tgr_data()`).

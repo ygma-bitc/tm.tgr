@@ -1,6 +1,6 @@
 Package: tm.tgr
 Title: 'teal' Modules for Volumetric Tumor Growth Rate
-Version: 0.0.0.9000
+Version: 0.1.0
 Authors@R: person(
     "Yaoguang", "Ma",
     email = "ygma0929@gmail.com",
