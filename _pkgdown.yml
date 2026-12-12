@@ -1,0 +1,33 @@
+url: https://ygma-bitc.github.io/tm.tgr/
+
+template:
+  bootstrap: 5
+
+navbar:
+  structure:
+    left: [reference, news]
+    right: [github]
+
+reference:
+  - title: Teal Modules
+    contents:
+      - tm_g_tgr
+      - tm_t_tgr
+  - title: Data Preparation
+    contents:
+      - standardize_adsl
+      - standardize_adtr
+      - prep_tgr_data
+  - title: TGR Estimation
+    contents:
+      - estimate_subject_tgr
+      - summarize_arm_tgr
+  - title: Tables and Plots
+    contents:
+      - build_tgr_table
+      - default_tgr_footnotes
+      - plot_tgr
+      - plot_tgr_interactive
+  - title: Synthetic Data
+    contents:
+      - make_synthetic_tgr_data

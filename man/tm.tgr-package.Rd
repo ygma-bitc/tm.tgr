@@ -12,6 +12,7 @@ Provides open-source 'teal' modules for interactive volumetric tumor trajectory 
 Useful links:
 \itemize{
   \item \url{https://github.com/ygma-bitc/tm.tgr}
+  \item \url{https://ygma-bitc.github.io/tm.tgr/}
   \item Report bugs at \url{https://github.com/ygma-bitc/tm.tgr/issues}
 }
 

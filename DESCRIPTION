@@ -14,7 +14,7 @@ Description: Provides open-source 'teal' modules for interactive volumetric
     squares on log-transformed tumor volume over time and summarized across
     treatment arms with t confidence intervals.
 License: MIT + file LICENSE
-URL: https://github.com/ygma-bitc/tm.tgr
+URL: https://github.com/ygma-bitc/tm.tgr, https://ygma-bitc.github.io/tm.tgr/
 BugReports: https://github.com/ygma-bitc/tm.tgr/issues
 Depends:
     R (>= 4.1)
@@ -31,6 +31,7 @@ Imports:
     teal.widgets (>= 0.4.0)
 Suggests:
     knitr,
+    pkgdown,
     pkgload,
     rmarkdown,
     teal.data (>= 0.5.0),

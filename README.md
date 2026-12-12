@@ -1,5 +1,8 @@
 # tm.tgr
 
+[![R-CMD-check](https://github.com/ygma-bitc/tm.tgr/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/ygma-bitc/tm.tgr/actions/workflows/R-CMD-check.yaml)
+[![pkgdown](https://github.com/ygma-bitc/tm.tgr/actions/workflows/pkgdown.yaml/badge.svg)](https://github.com/ygma-bitc/tm.tgr/actions/workflows/pkgdown.yaml)
+
 `tm.tgr` is an open-source R package providing paired [`teal`](https://insightsengineering.github.io/teal/) modules — `tm_g_tgr()` for interactive volumetric tumor trajectory review (`plotly::plot_ly()`) and `tm_t_tgr()` for arm-level TGR summary tables (`rtables`) — together with reusable non-Shiny builders for exploratory **volumetric tumor growth rate (TGR)** review in glioma and similar solid-tumor studies.
 
 ## v1 Public Surface
