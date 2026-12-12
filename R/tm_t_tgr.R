@@ -1,16 +1,15 @@
 #' Teal table module for volumetric tumor growth rate (TGR)
 #'
 #' Interactive `teal` module displaying an arm-level `rtables` volumetric TGR
-#' summary table with `teal.picks` encodings (dataset prefix omitted from
-#' collapsed badges) and reproducible `Show R code` output. Use [tm_g_tgr()]
-#' for the companion interactive `plotly::plot_ly()` volumetric trajectory plot
-#' module.
+#' summary table with `teal.picks` encodings and reproducible `Show R code`
+#' output. Use [tm_g_tgr()] for the companion interactive `plotly::plot_ly()`
+#' volumetric trajectory plot module.
 #'
 #' The v1 estimator fits subject-level OLS on `log(VOLUME) ~ TIME_MONTHS`,
 #' reports percent volume change per `period_months` (default `6`), and
 #' summarizes treatment arms by arithmetic mean and two-sided t confidence
-#' interval. This is an exploratory summary and not the published INDIGO linear
-#' mixed model.
+#' interval. This is an exploratory summary and not a longitudinal linear
+#' mixed-effects model.
 #'
 #' @inheritParams tm_g_tgr
 #' @param label (`character(1)`) Module label in the teal navigation bar.

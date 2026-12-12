@@ -42,8 +42,8 @@ normalize_tgr_input <- function(prep) {
 #' arm mean.
 #'
 #' Note: This v1 estimator is a transparent, dependency-light exploratory
-#' summary and is **not** the published INDIGO linear mixed model (reserved for
-#' a future extension such as `estimate_arm_tgr_lmm()`).
+#' summary and is **not** a longitudinal linear mixed-effects model (reserved
+#' for a future extension such as `estimate_arm_tgr_lmm()`).
 #'
 #' @param prep (`tgr_prep` or `data.frame`) Prepared longitudinal dataset from
 #'   [prep_tgr_data()] (or a `data.frame` containing `USUBJID`, `TRT01A`,

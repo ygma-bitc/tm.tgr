@@ -75,17 +75,16 @@ A \code{teal_module} object created by \code{\link[teal:module]{teal::module()}}
 }
 \description{
 Interactive \code{teal} module displaying an arm-level \code{rtables} volumetric TGR
-summary table with \code{teal.picks} encodings (dataset prefix omitted from
-collapsed badges) and reproducible \verb{Show R code} output. Use \code{\link[=tm_g_tgr]{tm_g_tgr()}}
-for the companion interactive \code{plotly::plot_ly()} volumetric trajectory plot
-module.
+summary table with \code{teal.picks} encodings and reproducible \verb{Show R code}
+output. Use \code{\link[=tm_g_tgr]{tm_g_tgr()}} for the companion interactive \code{plotly::plot_ly()}
+volumetric trajectory plot module.
 }
 \details{
 The v1 estimator fits subject-level OLS on \code{log(VOLUME) ~ TIME_MONTHS},
 reports percent volume change per \code{period_months} (default \code{6}), and
 summarizes treatment arms by arithmetic mean and two-sided t confidence
-interval. This is an exploratory summary and not the published INDIGO linear
-mixed model.
+interval. This is an exploratory summary and not a longitudinal linear
+mixed-effects model.
 }
 \examples{
 mod <- tm_t_tgr(

@@ -22,7 +22,7 @@ test_that("build_tgr_table() returns a VTableTree with arm columns and honest fo
   expect_match(txt, "Mean TGR \\(% per 6 months\\)")
   expect_match(txt, "95% CI \\(t-interval\\)")
   expect_match(txt, "Assessor filter: BIRC")
-  expect_match(txt, "not the published INDIGO linear mixed model")
+  expect_match(txt, "not a longitudinal linear mixed-effects model")
   expect_match(txt, "not a validated clinical surrogate")
 })
 

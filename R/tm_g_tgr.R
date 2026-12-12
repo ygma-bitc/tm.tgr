@@ -3,9 +3,8 @@
 #' Interactive `teal` module displaying subject-level volumetric tumor
 #' trajectories (`VOLUME` vs. `TIME_MONTHS`, colored by treatment arm) using
 #' [plot_tgr_interactive()] (`plotly::plot_ly()`) with point-level visit hover
-#' details, `teal.picks` encodings (dataset prefix omitted from collapsed
-#' badges), and reproducible `Show R code` output. Use [tm_t_tgr()] for the
-#' companion arm-level TGR summary table module.
+#' details, `teal.picks` encodings, and reproducible `Show R code` output. Use
+#' [tm_t_tgr()] for the companion arm-level TGR summary table module.
 #'
 #' @param label (`character(1)`) Module label in the teal navigation bar.
 #' @param adsl_name (`character(1)`) Name of the subject-level dataset in

@@ -69,9 +69,8 @@ A \code{teal_module} object created by \code{\link[teal:module]{teal::module()}}
 Interactive \code{teal} module displaying subject-level volumetric tumor
 trajectories (\code{VOLUME} vs. \code{TIME_MONTHS}, colored by treatment arm) using
 \code{\link[=plot_tgr_interactive]{plot_tgr_interactive()}} (\code{plotly::plot_ly()}) with point-level visit hover
-details, \code{teal.picks} encodings (dataset prefix omitted from collapsed
-badges), and reproducible \verb{Show R code} output. Use \code{\link[=tm_t_tgr]{tm_t_tgr()}} for the
-companion arm-level TGR summary table module.
+details, \code{teal.picks} encodings, and reproducible \verb{Show R code} output. Use
+\code{\link[=tm_t_tgr]{tm_t_tgr()}} for the companion arm-level TGR summary table module.
 }
 \examples{
 mod <- tm_g_tgr(

@@ -4,7 +4,7 @@
 
 ## v1 Public Surface
 
-- **Dual `teal` modules:** `tm_g_tgr()` renders an interactive `plotly::plot_ly()` spaghetti plot with point-level visit hover details; `tm_t_tgr()` renders an arm-level `rtables` summary table. Both share `teal.picks` encodings (with fixed dataset prefixes omitted from collapsed badges) and reproducible `Show R code` output.
+- **Dual `teal` modules:** `tm_g_tgr()` renders an interactive `plotly::plot_ly()` spaghetti plot with point-level visit hover details; `tm_t_tgr()` renders an arm-level `rtables` summary table. Both share public `teal.picks` encodings (automatically enabling `clip_fixed = TRUE` when supported by `teal.picks`) and reproducible `Show R code` output.
 - **Non-Shiny builders:** `standardize_adsl()`, `standardize_adtr()`, `prep_tgr_data()`, `estimate_subject_tgr()`, `summarize_arm_tgr()`, `build_tgr_table()`, `default_tgr_footnotes()`, `plot_tgr()` (static `ggplot2`), `plot_tgr_interactive()` (`plotly::plot_ly()`), and `make_synthetic_tgr_data()`.
 
 ## Scope and Scientific Context

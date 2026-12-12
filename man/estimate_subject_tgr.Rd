@@ -41,8 +41,8 @@ they remain counted in the population denominator \code{N} while excluded from t
 arm mean.
 
 Note: This v1 estimator is a transparent, dependency-light exploratory
-summary and is \strong{not} the published INDIGO linear mixed model (reserved for
-a future extension such as \code{estimate_arm_tgr_lmm()}).
+summary and is \strong{not} a longitudinal linear mixed-effects model (reserved
+for a future extension such as \code{estimate_arm_tgr_lmm()}).
 }
 \examples{
 syn <- make_synthetic_tgr_data(n_per_arm = 8L, seed = 1L)

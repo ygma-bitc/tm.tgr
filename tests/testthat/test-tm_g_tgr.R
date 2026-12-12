@@ -10,29 +10,6 @@ test_that("make_synthetic_tgr_data() returns generic synthetic ADSL and ADTR", {
   expect_true(all(two$ADTR$AVAL > 0))
 })
 
-test_that("clipped teal.picks badge hides dataset prefix while keeping tooltip and funnel", {
-  skip_if_not_installed("teal.data")
-
-  syn <- make_synthetic_tgr_data(design = "two_arm", n_per_arm = 4L, seed = 3L)
-  td <- teal.data::teal_data(ADSL = syn$ADSL, ADTR = syn$ADTR)
-
-  p_arm <- as_var_pick("TRT01A", dataname = "ADSL", allow_clear = FALSE)
-  r_arm <- teal.picks::resolver(p_arm, td)
-  badge_arm <- format_clipped_badge(r_arm)
-  html_arm <- as.character(badge_arm)
-  expect_match(html_arm, "TRT01A", fixed = TRUE)
-  expect_match(html_arm, "title=\"datasets: ADSL", fixed = TRUE)
-  expect_false(grepl(">ADSL", html_arm, fixed = TRUE))
-
-  p_asr <- as_filter_pick("ASSESSOR", val = "BIRC", dataname = "ADTR", allow_clear = TRUE)
-  r_asr <- teal.picks::resolver(p_asr, td)
-  badge_asr <- format_clipped_badge(r_asr)
-  html_asr <- as.character(badge_asr)
-  expect_match(html_asr, "ASSESSOR", fixed = TRUE)
-  expect_match(html_asr, "<svg", fixed = TRUE)
-  expect_false(grepl(">ADTR", html_asr, fixed = TRUE))
-})
-
 test_that("tm_g_tgr() returns a teal_module from character specs and teal.picks specs", {
   mod <- expect_silent(
     tm_g_tgr(

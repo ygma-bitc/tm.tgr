@@ -48,7 +48,7 @@ default_tgr_footnotes <- function(
       paste0(
         "Arm summary shows the arithmetic mean of subject TGRs with a %s%% ",
         "two-sided t confidence interval (df = n_analyzable - 1); ",
-        "not the published INDIGO linear mixed model. Non-estimable values are shown as NE."
+        "not a longitudinal linear mixed-effects model. Non-estimable values are shown as NE."
       ),
       pct_ci
     ),

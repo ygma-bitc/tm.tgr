@@ -177,8 +177,7 @@ srv_tgr_module <- function(
   shiny::moduleServer(id, function(input, output, session) {
     selectors <- tgr_picks_srv(
       picks_list = picks_list,
-      data = data,
-      output = output
+      data = data
     )
 
     iv <- NULL
