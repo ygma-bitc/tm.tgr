@@ -3,7 +3,7 @@
 [![R-CMD-check](https://github.com/ygma-bitc/tm.tgr/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/ygma-bitc/tm.tgr/actions/workflows/R-CMD-check.yaml)
 [![pkgdown](https://github.com/ygma-bitc/tm.tgr/actions/workflows/pkgdown.yaml/badge.svg)](https://github.com/ygma-bitc/tm.tgr/actions/workflows/pkgdown.yaml)
 
-`tm.tgr` is an open-source R package providing paired [`teal`](https://insightsengineering.github.io/teal/) modules — `tm_g_tgr()` for interactive volumetric tumor trajectory review (`plotly::plot_ly()`) and `tm_t_tgr()` for arm-level TGR summary tables (`rtables`) — together with reusable non-Shiny builders for exploratory **volumetric tumor growth rate (TGR)** review in glioma and similar solid-tumor studies.
+`tm.tgr` is an open-source R package providing paired [`teal`](https://pharmaverse.github.io/teal/) modules — `tm_g_tgr()` for interactive volumetric tumor trajectory review (`plotly::plot_ly()`) and `tm_t_tgr()` for arm-level TGR summary tables (`rtables`) — together with reusable non-Shiny builders for exploratory **volumetric tumor growth rate (TGR)** review in glioma and similar solid-tumor studies.
 
 ## v1 Public Surface
 
@@ -12,7 +12,7 @@
 
 ## Scope and Scientific Context
 
-In the public INDIGO study (vorasidenib vs. placebo; [NCT04164901](https://clinicaltrials.gov/study/NCT04164901); [Mellinghoff et al., *NEJM* 2023](https://www.nejm.org/doi/full/10.1056/NEJMoa2304194); [SNO abstract LTBK-06](https://pmc.ncbi.nlm.nih.gov/articles/PMC10656880/)), tumor growth rate was reported as a secondary endpoint defined as the **percentage change in tumor volume every 6 months** under blinded independent review, with arm comparisons assessed using a log-scale linear mixed model.
+In the public INDIGO study (vorasidenib vs. placebo; [NCT04164901](https://clinicaltrials.gov/study/NCT04164901); [Mellinghoff et al., *NEJM* 2023](https://doi.org/10.1056/NEJMoa2304194); [SNO abstract LTBK-06](https://doi.org/10.1093/neuonc/noad179.1202)), tumor growth rate was reported as a secondary endpoint defined as the **percentage change in tumor volume every 6 months** under blinded independent review, with arm comparisons assessed using a log-scale linear mixed model.
 
 **Important caveats for v1:**
 
@@ -117,18 +117,18 @@ You can also launch the bundled synthetic example app via `shiny::runApp(system.
 
 ### Clinical endpoint motivation (TGR)
 
-- Mellinghoff IK, van den Bent MJ, Blumenthal DT, et al. Vorasidenib in IDH1- or IDH2-Mutant Low-Grade Glioma (INDIGO). *N Engl J Med.* 2023;389(7):589–601. doi:10.1056/NEJMoa2304194 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/37272516/), [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11445763/)).
-- Cloughesy TF, van den Bent MJ, Touat M, et al. Vorasidenib in IDH1-mutant or IDH2-mutant low-grade glioma (INDIGO): secondary and exploratory endpoints from a randomised, double-blind, placebo-controlled, phase 3 trial. *Lancet Oncol.* 2025;26(12):1665–1675. doi:10.1016/S1470-2045(25)00472-3 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/41175888/)).
-- Wen PY, Mellinghoff IK, van den Bent MJ, et al. LTBK-06. Impact of vorasidenib treatment on mutant IDH1 or IDH2 diffuse glioma tumor growth rate: results from the randomized, double-blind, phase 3 INDIGO study. *Neuro-Oncology.* 2023;25(Suppl 5):v310–v311. doi:10.1093/neuonc/noad179.1202 ([PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10656880/)).
+- Mellinghoff IK, van den Bent MJ, Blumenthal DT, et al. Vorasidenib in IDH1- or IDH2-Mutant Low-Grade Glioma (INDIGO). *N Engl J Med.* 2023;389(7):589–601. [doi:10.1056/NEJMoa2304194](https://doi.org/10.1056/NEJMoa2304194).
+- Cloughesy TF, van den Bent MJ, Touat M, et al. Vorasidenib in IDH1-mutant or IDH2-mutant low-grade glioma (INDIGO): secondary and exploratory endpoints from a randomised, double-blind, placebo-controlled, phase 3 trial. *Lancet Oncol.* 2025;26(12):1665–1675. [doi:10.1016/S1470-2045(25)00472-3](https://doi.org/10.1016/S1470-2045%2825%2900472-3).
+- Wen PY, Mellinghoff IK, van den Bent MJ, et al. LTBK-06. Impact of vorasidenib treatment on mutant IDH1 or IDH2 diffuse glioma tumor growth rate: results from the randomized, double-blind, phase 3 INDIGO study. *Neuro-Oncology.* 2023;25(Suppl 5):v310–v311. [doi:10.1093/neuonc/noad179.1202](https://doi.org/10.1093/neuonc/noad179.1202).
 - ClinicalTrials.gov. Study of Vorasidenib (AG-881) in Participants With Residual or Recurrent Grade 2 Glioma With an IDH1 or IDH2 Mutation (INDIGO). Identifier: [NCT04164901](https://clinicaltrials.gov/study/NCT04164901).
 
 ### Volumetric growth kinetics and statistical methodology
 
-- Ferté C, Fernandez M, Hollebecque A, et al. Tumor growth rate is an early indicator of antitumor drug activity in phase I clinical trials. *Clin Cancer Res.* 2014;20(1):246–252. doi:10.1158/1078-0432.CCR-13-2098 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/24240109/)).
-- Huang RY, Young RJ, Ellingson BM, et al. Volumetric analysis of IDH-mutant lower-grade glioma: a natural history study of tumor growth rates before and after treatment. *Neuro-Oncology.* 2020;22(12):1822–1830. doi:10.1093/neuonc/noaa105 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/32328652/), [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7746936/)).
-- Ellingson BM, Kim GHJ, Brown M, et al. Volumetric measurements are preferred in the evaluation of mutant IDH inhibition in non-enhancing diffuse gliomas: evidence from a phase I trial of ivosidenib. *Neuro-Oncology.* 2022;24(5):770–778. doi:10.1093/neuonc/noab256 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/34739556/)).
-- Pallud J, Blonski M, Mandonnet E, et al. Velocity of tumor spontaneous expansion predicts long-term outcomes for diffuse low-grade gliomas. *Neuro-Oncology.* 2013;15(5):595–606. doi:10.1093/neuonc/nos331 ([PubMed](https://pubmed.ncbi.nlm.nih.gov/23393207/)).
-- Laird NM, Ware JH. Random-effects models for longitudinal data. *Biometrics.* 1982;38(4):963–974. doi:10.2307/2529876. (Background for longitudinal linear mixed-effects modeling; deferred as a future extension point in `tm.tgr`.)
+- Ferté C, Fernandez M, Hollebecque A, et al. Tumor growth rate is an early indicator of antitumor drug activity in phase I clinical trials. *Clin Cancer Res.* 2014;20(1):246–252. [doi:10.1158/1078-0432.CCR-13-2098](https://doi.org/10.1158/1078-0432.CCR-13-2098).
+- Huang RY, Young RJ, Ellingson BM, et al. Volumetric analysis of IDH-mutant lower-grade glioma: a natural history study of tumor growth rates before and after treatment. *Neuro-Oncology.* 2020;22(12):1822–1830. [doi:10.1093/neuonc/noaa105](https://doi.org/10.1093/neuonc/noaa105).
+- Ellingson BM, Kim GHJ, Brown M, et al. Volumetric measurements are preferred in the evaluation of mutant IDH inhibition in non-enhancing diffuse gliomas: evidence from a phase I trial of ivosidenib. *Neuro-Oncology.* 2022;24(5):770–778. [doi:10.1093/neuonc/noab256](https://doi.org/10.1093/neuonc/noab256).
+- Pallud J, Blonski M, Mandonnet E, et al. Velocity of tumor spontaneous expansion predicts long-term outcomes for diffuse low-grade gliomas. *Neuro-Oncology.* 2013;15(5):595–606. [doi:10.1093/neuonc/nos331](https://doi.org/10.1093/neuonc/nos331).
+- Laird NM, Ware JH. Random-effects models for longitudinal data. *Biometrics.* 1982;38(4):963–974. [doi:10.2307/2529876](https://doi.org/10.2307/2529876). (Background for longitudinal linear mixed-effects modeling; deferred as a future extension point in `tm.tgr`.)
 
 ### Data standards and software ecosystem
 
