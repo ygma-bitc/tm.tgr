@@ -138,4 +138,4 @@ You can also launch the bundled synthetic example app via `shiny::runApp(system.
 
 ## License
 
-MIT — see [LICENSE](LICENSE) and [LICENSE.md](LICENSE.md).
+MIT — see [LICENSE](LICENSE).
