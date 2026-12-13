@@ -234,5 +234,4 @@ You can also launch the bundled synthetic example app via
 
 ## License
 
-MIT — see [LICENSE](https://ygma-bitc.github.io/tm.tgr/LICENSE) and
-[LICENSE.md](https://ygma-bitc.github.io/tm.tgr/LICENSE.md).
+MIT — see [LICENSE](https://ygma-bitc.github.io/tm.tgr/LICENSE).
